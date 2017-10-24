@@ -257,4 +257,17 @@ $result = Product::where("name = $name");
 ]
 */
 ```
+
+#### byId
+Trae un elemento por ID
+
+> Hace un "SELECT * FROM _Nombre_de_la_clase_ WHERE id = _Id_"
+
+```php
+$result = Product::byId(2);
+
+/*
+Product("id"=>"2","name"=>"Prod2")
+*/
+```
  
