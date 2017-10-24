@@ -270,4 +270,30 @@ $result = Product::byId(2);
 Product("id"=>"2","name"=>"Prod2")
 */
 ```
- 
+
+#### create
+Crea la entidad dentro de la base de datos y le agrega el ID autogenerado
+
+```php
+$prod = new Product();
+$prod->name = "Prod3";
+$prod->create();
+
+/*
+Product("id"=>"3","name"=>"Prod3")
+*/
+```
+
+#### update
+Actualiza la entidad
+
+```php
+$prod = Product::byId(3);
+$prod->name = "Prod-3";
+$prod->update();
+
+/*
+Product("id"=>"3","name"=>"Prod-3")
+*/
+```
+
